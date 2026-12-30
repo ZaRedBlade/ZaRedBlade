@@ -1,3 +1,9 @@
+![Adham Elzorkani](docs/cover.png)
+
+![What the projects output: a mapped room with a planned route, a log spectrum, two step responses, and the first bytes of four files](docs/projects-sheet.png)
+
+![The same work, in motion](docs/projects-reel.gif)
+
 # Adham Elzorkani
 
 AI engineering student in Egypt, working mostly on embedded systems (ESP32, Arduino),
